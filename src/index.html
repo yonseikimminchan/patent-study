@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>변리사 1차 法 학습실</title>
+<meta name="claude:search" content="변리사 1차 시험 대비 학습실입니다. 산업재산권법(특허법·상표법·디자인보호법·실용신안법·조약)과 민법개론(총칙·물권·채권)의 조문을 순서대로 읽으며 출제 포인트와 OX를 반복하고, 5지선다 실전 모의고사를 제한 시간 안에 풀고, 메모·회독·오답을 기록합니다. 버건디 가죽 장정과 금박 法 엠블럼을 쓴 법학 교재 같은 화면입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141113);--ink:light-dark(#1a1416,#efe9e4);--mut:light-dark(#6b5f62,#b5a9a6);--band:light-dark(#4b0f1d,#2c0a12);--band2:light-dark(#3a0b16,#200710);--gold:light-dark(#b08a3c,#d8b66c);--paper:light-dark(#f6f3f1,#1d181a);--line:light-dark(#e3dcd8,#352c2e);--acc:light-dark(#9e1b2f,#ff8d9b);--ok:light-dark(#1d4f9c,#8db4ff);--ng:light-dark(#b3261e,#ff8a80);--card:light-dark(#ffffff,#181416);--serif:"Noto Serif KR","Nanum Myeongjo",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.2;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:20px}
+.btn{min-height:44px;padding:9px 18px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);font-weight:500}
+.btn.pri{background:var(--band);border-color:var(--band);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1416;font-weight:700}
+.btn[disabled]{opacity:.45;cursor:default}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:13px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#f6ecdf;position:relative;overflow:hidden;border-bottom:3px solid var(--gold)}
+.top::after{content:"法";position:absolute;right:-30px;top:-70px;font:900 300px/1 var(--serif);color:#fff;opacity:.06;pointer-events:none}
+.top .wrap{display:flex;align-items:center;gap:22px;padding-block:22px 18px;position:relative;z-index:1}
+.emb{width:92px;height:92px;flex:none}
+.top h1{font-size:clamp(26px,4.2vw,40px);font-weight:900;letter-spacing:-.5px;color:#fff}
+.top .han{font-family:var(--serif);font-size:15px;color:var(--gold);margin-top:6px;letter-spacing:1px}
+.top .meta{margin-left:auto;text-align:right;font-size:14px;color:#e9d9c9}
+.top .dday{font:900 34px/1 var(--serif);color:#fff}
+.seal{display:inline-grid;place-items:center;width:34px;height:34px;border:2px solid #e0484f;color:#ff6b6b;font:900 12px/1.05 var(--serif);border-radius:4px;transform:rotate(-6deg);margin-left:10px;vertical-align:middle;text-align:center;letter-spacing:-1px}
+nav.tabs{background:var(--band2);position:sticky;top:0;z-index:20}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto}
+nav.tabs a{flex:none;color:#e9d9c9;text-decoration:none;padding:13px 16px;font-weight:500;border-bottom:3px solid transparent;min-height:44px}
+nav.tabs a[aria-current=page]{color:#fff;border-bottom-color:var(--gold)}
+.sync{margin-left:auto;align-self:center;font-size:12.5px;color:#cdb9a8;white-space:nowrap;padding-left:10px}
+@media(max-width:700px){.top .meta{display:none}.emb{width:64px;height:64px}.top::after{font-size:200px;top:-40px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <svg class="emb" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="ring" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+      <circle cx="60" cy="60" r="58" fill="#3a0b16" stroke="#c9a456" stroke-width="2"/>
+      <circle cx="60" cy="60" r="53" fill="none" stroke="#c9a456" stroke-width=".8"/>
+      <circle cx="60" cy="60" r="36" fill="none" stroke="#c9a456" stroke-width="1.4"/>
+      <text font-size="9.6" letter-spacing="1.6" fill="#e3c47e" font-family="Noto Serif KR,serif"><textPath href="#ring">변리사 제1차 시험 · 산업재산권법 · 민법개론 ·</textPath></text>
+      <text x="60" y="77" text-anchor="middle" font-size="46" font-weight="900" fill="#f2d892" font-family="Noto Serif KR,serif">法</text>
+      <path d="M40 87 h40" stroke="#c9a456" stroke-width="1"/>
+    </svg>
+    <div>
+      <h1>변리사 1차 法 학습실</h1>
+      <p class="han">제64회 변리사 1차 대비 ― 산업재산권법 · 민법개론</p>
+    </div>
+    <div class="meta"><div class="dday" id="dday">D-</div><div>2027. 2. 27. 제64회 1차 기준</div></div>
+  </div>
+</header>
+<nav class="tabs" aria-label="학습 메뉴"><div class="wrap">
+  <a href="#home" data-v="home">서재</a>
+  <a href="#study" data-v="study">조문 학습지</a>
+  <a href="#drill" data-v="drill">OX 반복</a>
+  <a href="#exam" data-v="exam">실전 모의고사</a>
+  <a href="#past" data-v="past">기출 정리</a>
+  <a href="#notes" data-v="notes">내 노트</a>
+  <span class="sync" id="sync">저장소 연결 중…</span>
+</div></nav>
+
+<style>
+main{padding-block:28px 60px}
+.lead{font-size:17px;color:var(--mut);max-width:70ch}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr))}
+.panel{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:18px}
+.stat b{display:block;font:900 34px/1.1 var(--serif);color:light-dark(#4b0f1d,#d8b66c)}
+.stat span{color:var(--mut);font-size:14px}
+.bar{height:8px;border-radius:99px;background:var(--paper);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--gold)}
+.lawcard{display:grid;gap:6px;text-align:left;border:1px solid var(--line);border-left:6px solid var(--band);border-radius:8px;background:var(--card);padding:16px}
+.lawcard h3{font-size:21px}
+.lawcard small{color:var(--mut)}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;margin:34px 0 14px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.sec-h h2{font-size:26px}
+.sec-h p{margin:0;color:var(--mut)}
+</style>
+<main class="wrap" id="app" tabindex="-1"><p class="lead" id="boot">학습 자료를 불러오는 중입니다…</p></main>
+
+<script>
+{
+const app = document.getElementById('app');
+const $ = id => document.getElementById(id);
+function toast(t){ const p = document.createElement('p'); p.className = 'toast'; p.setAttribute('role', 'status'); p.textContent = t; document.body.append(p); setTimeout(() => p.remove(), 2600); }
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const LAWS = [
+  {id:'patent', name:'특허법', sub:'실용신안법 준용 조문 포함', subj:'ip'},
+  {id:'tm', name:'상표법', sub:'', subj:'ip'},
+  {id:'design', name:'디자인보호법', sub:'', subj:'ip'},
+  {id:'extra', name:'실용신안·조약', sub:'실용신안법 특칙 · 파리협약 · PCT', subj:'ip', virtual:true},
+  {id:'civil', name:'민법', sub:'총칙 · 물권 · 채권 (제1조~제766조)', subj:'civil'},
+];
+const LAWNAME = {patent:'특허법', tm:'상표법', design:'디자인보호법', civil:'민법', utility:'실용신안법', treaty:'조약'};
+const TREATY = {paris:'파리협약', pct:'특허협력조약(PCT)', madrid:'마드리드 의정서', hague:'헤이그 협정', trips:'TRIPS 협정'};
+const EXAM_DAY = new Date(2027, 1, 27);
+
+/* ---------- store: account db (private) with local fallback ---------- */
+const St = {docs:{}, mode:'local', db:null, col:null, q:{}, t:{}};
+St.lsGet = () => { try { return JSON.parse(localStorage.getItem('ptl-store') || '{}'); } catch(e){ return {}; } };
+St.lsPut = () => { try { localStorage.setItem('ptl-store', JSON.stringify(St.docs)); } catch(e){} };
+St.get = (id, d) => St.docs[id] ?? d;
+St.put = (id, obj) => {
+  St.docs[id] = obj; St.lsPut();
+  if (St.mode !== 'db') return;
+  clearTimeout(St.t[id]);
+  St.t[id] = setTimeout(() => {
+    const body = St.docs[id];
+    St.q[id] = (St.q[id] || Promise.resolve()).then(() => body === undefined ? St.col.doc(id).delete() : St.col.doc(id).set(body)).catch(e => { if (e && e.code === 'quota_exceeded') setSync('저장 공간이 가득 찼어요', true); });
+  }, 600);
+};
+St.del = id => { delete St.docs[id]; St.put(id, undefined); delete St.docs[id]; St.lsPut(); };
+function setSync(t, bad){ const el = document.getElementById('sync'); el.textContent = t; el.style.color = bad ? '#ffb4a8' : ''; }
+async function connect(){
+  St.docs = St.lsGet();
+  setSync('이 기기에 저장 중');
+  try {
+    if (!window.claude || !claude.use) return;
+    const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+    const uid = user ? await user.id() : null;
+    if (!db || !uid) return;
+    const col = db.collection('data/users/' + uid);
+    let timer = setTimeout(() => setSync('계정 저장소 응답 대기 중'), 10000);
+    const snap = await col.get();
+    clearTimeout(timer);
+    const remote = {};
+    snap.docs.forEach(d => { remote[d.id] = d.data(); });
+    St.db = db; St.col = col; St.mode = 'db';
+    // first connection: carry this device's notes up when the account store is empty
+    if (snap.empty && Object.keys(St.docs).length) { Object.keys(St.docs).forEach(k => St.put(k, St.docs[k])); }
+    else { St.docs = Object.assign({}, remote); St.lsPut(); }
+    setSync('계정에 저장 · 모든 기기 동기화');
+    render();
+  } catch(e) { setSync('이 기기에 저장 중'); }
+}
+
+/* ---------- data ---------- */
+const cache = {};
+async function getJSON(path, label){
+  if (cache[path]) return cache[path];
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(res.status);
+  const reader = res.body.getReader(); const parts = []; let got = 0;
+  for(;;){ const {done, value} = await reader.read(); if (done) break; parts.push(value); got += value.length; const b = document.getElementById('boot'); if (b && label) b.textContent = `${label} 불러오는 중… ${Math.round(got/1024)}KB`; }
+  const buf = new Uint8Array(got); let o = 0; for (const p of parts){ buf.set(p, o); o += p.length; }
+  return cache[path] = JSON.parse(new TextDecoder().decode(buf));
+}
+let POINTS = [], PBY = {}, EXAMS = [], META = {};
+const LAW = {};
+async function law(lid){
+  if (LAW[lid]) return LAW[lid];
+  const rows = await getJSON(`data/law-${lid}.json`, LAWNAME[lid] + ' 조문');
+  const units = []; let path = {}; let cur = null;
+  const order = {'편':0,'장':1,'절':2,'관':3};
+  rows.forEach(r => {
+    if (r.h){ const lv = order[r.h] ?? 1; Object.keys(path).forEach(k => { if (order[k] >= lv) delete path[k]; }); path[r.h] = r.t; cur = {i:units.length, path:Object.values(path).join(' › '), t:r.t, lv, arts:[]}; units.push(cur); return; }
+    if (!cur){ cur = {i:0, path:'', t:'총칙', lv:1, arts:[]}; units.push(cur); }
+    r.u = cur.i; cur.arts.push(r);
+  });
+  const arts = {}; rows.forEach(r => { if (r.k) arts[r.k] = r; });
+  const us = units.filter(u => u.arts.length); us.forEach((u, j) => u.i = j);
+  return LAW[lid] = {rows, units: us, arts};
+}
+async function sub(lid){ const rows = await getJSON(`data/sub-${lid}.json`); const m = {}; rows.forEach(r => m[r.id] = r); return m; }
+
+/* ---------- helpers ---------- */
+const dday = () => { const t = new Date(); t.setHours(0,0,0,0); return Math.round((EXAM_DAY - t) / 864e5); };
+const prog = () => St.get('prog', {r:{}, f:{}, last:null});
+const oxs = () => St.get('ox', {});
+const noteId = (law, k) => `n-${law}-${k}`.replace(/[^A-Za-z0-9_.~:@+-]/g, '_');
+const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+const allOX = () => POINTS.flatMap(p => p.O.map((o, i) => ({...o, id:`${p.id}~${i}`, p})));
+const refLabel = (lw, r) => r.includes(' ') ? `${LAWNAME[r.split(' ')[0]] || ''} ${artLabel(r.split(' ')[0], r.split(' ')[1])}` : artLabel(lw, r);
+const artLabel = (lawId, k) => lawId === 'treaty' ? (TREATY[k] || k) : lawId === 'utility' ? `실용신안법 ${artLabel('patent', k)}` : `제${String(k).replace('-', '조의')}${String(k).includes('-') ? '' : '조'}`;
+const okA = (q, i) => q.aa ? q.aa.includes(i) : i === q.a;
+const ansTxt = q => (q.aa || [q.a]).map(i => NUM[i]).join('·');
+const jdC = j => j === 'O' ? 'o' : j === 'X' ? 'x' : 'm';
+function oeH(q, i){ const t = q.e[i]; if (!t) return ''; const j = q.ej && q.ej[i]; return `<p class="oe">${j ? `<b class="jd ${jdC(j)}">${j}</b> ` : ''}${esc(t)}</p>`; }
+function qHead(q){ return q.img ? `<figure class="qimg"><img src="data/${esc(q.img)}" alt="${q.n}번 문제 원문(시험지 스캔)" loading="lazy"><figcaption>시험지 원문(스캔)</figcaption></figure>` : `<p class="qs">${esc(q.q)}</p>${q.b.length ? `<div class="qbox">${q.b.map(b => `<p>${esc(b)}</p>`).join('')}</div>` : ''}`; }
+function oT(q, o){ return q.img ? '' : esc(o); }
+function bxH(q){ return q.bx && q.bx.length ? `<div class="bxe">${q.bx.map(([k, j, t]) => `<p><b class="jd ${jdC(j)}">${esc(k)} ${j}</b> ${esc(t)}</p>`).join('')}</div>` : ''; }
+function refBtns(q){ return q.refs.map(r => { const [lw, k] = r.includes(' ') ? r.split(' ') : [q.law, r]; return ['patent','tm','design','civil'].includes(lw) ? `<button data-jump="${lw}|${esc(k)}">${esc(refLabel(q.law, r))}</button>` : `<span class="chip">${esc(refLabel(q.law, r))}</span>`; }).join(''); }
+let GIDX = null;
+async function gidx(){ return GIDX || (GIDX = await getJSON('data/gichul-idx.json')); }
+async function gset(r){ let s = setOf('g' + r); if (s) return s; s = await getJSON(`data/gichul-${r}.json`, `제${r}회 기출`); if (!setOf(s.id)) EXAMS.push(s); return s; }
+
+let st = {view:'home', lid:'patent', unit:0, filter:'all', qry:'', drill:null, exam:null, rv:null, notesQ:'', pastF:'', pv:null, pvHide:false};
+
+/* ---------- views ---------- */
+function home(){
+  const P = prog(), O = oxs();
+  const ox = allOX(); const tried = ox.filter(x => O[x.id]); const okN = tried.filter(x => O[x.id][0] > 0 && O[x.id][2] === 1).length;
+  const ex = St.get('exam', {}); const best = Object.values(ex).map(e => e.best || 0); const bestAvg = best.length ? Math.max(...best) : null;
+  const memos = Object.keys(St.docs).filter(k => k.startsWith('n-')).length;
+  const read = Object.keys(P.r).length;
+  const keyCount = POINTS.length, keyRead = POINTS.filter(p => P.r[`${p.law}:${p.k}`]).length;
+  const last = P.last;
+  app.innerHTML = `
+  <p class="lead">조문을 순서대로 읽고(학습지) → 출제 포인트를 OX로 반복하고 → 실전 모의고사로 점검하는 순서로 공부하도록 짰습니다. 회독·메모·오답은 자동으로 저장됩니다.</p>
+  <div class="grid g4" style="margin-top:18px">
+    <div class="panel stat"><span>핵심 조문 회독</span><b>${keyRead} / ${keyCount}</b><span>전체 조문 ${read}개 체크</span><div class="bar"><i style="width:${pct(keyRead,keyCount)}%"></i></div></div>
+    <div class="panel stat"><span>OX 최근 정답</span><b>${tried.length ? pct(okN, tried.length) + '%' : '—'}</b><span>${tried.length} / ${ox.length}문항 풀어봄</span><div class="bar"><i style="width:${pct(tried.length, ox.length)}%"></i></div></div>
+    <div class="panel stat"><span>모의고사 최고 평균</span><b>${bestAvg === null ? '—' : bestAvg + '점'}</b><span>합격선 평균 60점 · 과목 40점</span><div class="bar"><i style="width:${bestAvg || 0}%"></i></div></div>
+    <div class="panel stat"><span>내 메모</span><b>${memos}</b><span>조문·문제에 남긴 메모</span></div>
+  </div>
+  ${last ? `<div class="panel" style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center"><span>이어서 읽기 · <b>${esc(LAWNAME[last.lid])}</b> ${esc(last.t || '')}</span><button class="btn pri" data-go-study="${esc(last.lid)}" data-unit="${last.unit}" style="margin-left:auto">학습지 열기</button></div>` : ''}
+  ${runV()}
+  <div class="panel gcta"><div><b style="font-family:var(--serif)">기출 정리 · 제59~63회</b><p class="mut" style="margin:.2em 0 0">1·2교시 실제 기출을 CBT로 풀고, 지문마다 O·X 판단과 근거 조문 해설을 봅니다. 학습지 조문에는 ‘기출 n문항’ 표시가 붙습니다.</p></div><a class="btn gold" href="#past">기출 정리 열기</a></div>
+  <div class="sec-h"><h2>과목별 서가</h2><p>조문 원문 · 출제 포인트 · 관련 시행령·시행규칙</p></div>
+  <div class="grid g4">${LAWS.map(l => { const pts = POINTS.filter(p => l.virtual ? (p.law === 'utility' || p.law === 'treaty') : p.law === l.id); const r = pts.filter(p => P.r[`${p.law}:${p.k}`]).length;
+    return `<button class="lawcard" data-go-study="${l.id}" data-unit="0"><small>${l.subj === 'ip' ? '1교시 산업재산권법' : '2교시 민법개론'}</small><h3>${esc(l.name)}</h3>${l.sub ? `<small>${esc(l.sub)}</small>` : ''}<span>출제 포인트 ${pts.length}개 · 회독 ${r}</span><div class="bar"><i style="width:${pct(r, pts.length)}%"></i></div></button>`; }).join('')}</div>
+  <div class="sec-h"><h2>시험 구성</h2><p>제62회 시행계획 공고 기준</p></div>
+  <div class="grid g4">
+    <div class="panel"><b style="font-family:var(--serif)">1교시 산업재산권법</b><p style="margin:.4em 0 0">40문항 · 70분<br>특허·실용신안 약 20, 상표 약 10, 디자인 약 10 (조약 포함)</p></div>
+    <div class="panel"><b style="font-family:var(--serif)">2교시 민법개론</b><p style="margin:.4em 0 0">40문항 · 70분<br>총칙·물권·채권 (친족·상속 제외)</p></div>
+    <div class="panel"><b style="font-family:var(--serif)">합격 기준</b><p style="margin:.4em 0 0">매 과목 40점 이상, 전 과목 평균 60점 이상 득점자 중 고득점 순<br><small style="color:var(--mut)">3교시 자연과학개론은 이 학습실 범위 밖</small></p></div>
+    <div class="panel"><b style="font-family:var(--serif)">적용 법령 주의</b><p style="margin:.4em 0 0">첨부된 특허법(제21955호)·디자인보호법(제21951호)은 <b>2027. 3. 16. 시행</b>입니다. 시험일 기준 현행 조문과 다른 부분(회복 신청 등)은 학습지에 표시했습니다.</p></div>
+  </div>`;
+}
+
+/* --- 조문 학습지 --- */
+async function study(){
+  const lid = st.lid;
+  const tabs = `<div class="lawtabs" role="tablist">${LAWS.map(l => `<button role="tab" aria-selected="${l.id === lid}" data-lid="${l.id}">${esc(l.name)}</button>`).join('')}</div>`;
+  if (lid === 'extra'){
+    const pts = POINTS.filter(p => p.law === 'utility' || p.law === 'treaty');
+    app.innerHTML = `${tabs}<div class="studyhead"><h2>실용신안법 · 산업재산권 조약</h2><p class="lead">실용신안법과 조약 원문은 아직 첨부되지 않아 출제 포인트만 먼저 정리했습니다. 원문을 업로드해 주시면 조문 순서대로 추가합니다.</p></div><div class="arts">${pts.map(p => pointCard(p, true)).join('')}</div>`;
+    return;
+  }
+  app.innerHTML = `${tabs}<p class="lead" id="boot">조문을 불러오는 중…</p>`;
+  const L = await law(lid);
+  try { await gidx(); } catch(e){}
+  if (st.lid !== lid || st.view !== 'study') return;
+  const P = prog();
+  const pts = PBY[lid] || {};
+  const q = st.qry.trim();
+  let list, title;
+  if (q){ list = L.rows.filter(r => r.k && (r.no + r.t + r.p.join(' ')).includes(q)).slice(0, 60); title = `‘${esc(q)}’ 검색 결과 ${list.length}건${list.length === 60 ? ' (앞 60건)' : ''}`; }
+  else if (st.filter === 'key'){ list = L.rows.filter(r => r.k && pts[r.k]); title = `출제 포인트 조문 ${list.length}개`; }
+  else if (st.filter === 'fav'){ list = L.rows.filter(r => r.k && P.f[`${lid}:${r.k}`]); title = `즐겨찾기 ${list.length}개`; }
+  else if (st.filter === 'memo'){ list = L.rows.filter(r => r.k && St.docs[noteId(lid, r.k)]); title = `메모한 조문 ${list.length}개`; }
+  else if (st.filter === 'gq'){ list = L.rows.filter(r => r.k && GIDX && GIDX.by[`${lid}:${r.k}`]); title = `제59~63회 기출에 나온 조문 ${list.length}개`; }
+  else if (st.filter === 'new'){ list = L.rows.filter(r => r.k && !r.d && !P.r[`${lid}:${r.k}`]).slice(0, 40); title = `아직 회독하지 않은 조문 (앞 40개)`; }
+  else { const u = L.units[Math.min(st.unit, L.units.length - 1)]; list = u.arts; title = esc(u.path || u.t); }
+  const U = L.units, cu = Math.min(st.unit, U.length - 1);
+  const ver = (META[lid] || {})['법'] || '';
+  app.innerHTML = `${tabs}
+  <div class="studywrap">
+    <aside class="toc" aria-label="목차">
+      <label class="srch"><span>조문 검색</span><input id="q" type="search" placeholder="예: 분할출원, 제29조" value="${esc(st.qry)}"></label>
+      <div class="filters">${[['all','차례대로'],['key','★ 포인트'],['gq','기출'],['fav','즐겨찾기'],['memo','메모'],['new','미회독']].map(([k,t]) => `<button data-filter="${k}" aria-pressed="${st.filter === k && !q}">${t}</button>`).join('')}</div>
+      <ol>${U.map(u => `<li class="lv${u.lv}"><button data-unit="${u.i}" aria-current="${st.filter === 'all' && !q && u === U[cu]}">${esc(u.t)} <small>${u.arts.filter(a => P.r[`${lid}:${a.k}`]).length}/${u.arts.length}</small></button></li>`).join('')}</ol>
+    </aside>
+    <section>
+      <div class="studyhead"><p class="ver">${esc(LAWNAME[lid])} ${esc(ver)}</p><h2>${title}</h2></div>
+      <div class="arts">${list.map(a => artCard(lid, a)).join('') || '<p class="lead">해당하는 조문이 없습니다.</p>'}</div>
+      ${st.filter === 'all' && !q ? `<div class="pager"><button class="btn" data-unit="${cu - 1}" ${cu ? '' : 'disabled'}>← 이전</button><span>${cu + 1} / ${U.length}</span><button class="btn pri" data-unit="${cu + 1}" ${cu < U.length - 1 ? '' : 'disabled'}>다음 →</button></div>` : ''}
+    </section>
+  </div>`;
+  if (st.filter === 'all' && !q){ const p2 = prog(); const was = p2.last || {}; if (was.lid !== lid || was.unit !== cu){ p2.last = {lid, unit:cu, t:U[cu].t}; St.put('prog', p2); } }
+}
+function artCard(lid, a){
+  const P = prog(), key = `${lid}:${a.k}`, r = P.r[key] || 0, fav = P.f[key];
+  const pts = (PBY[lid] || {})[a.k] || [];
+  const memo = St.docs[noteId(lid, a.k)];
+  const lv = pts.length ? Math.max(...pts.map(p => p.lv)) : 0;
+  const gq = GIDX && GIDX.by[`${lid}:${a.k}`];
+  return `<article class="art${a.d ? ' del' : ''}${pts.length ? ' key' : ''}" id="a-${lid}-${a.k}">
+    <header><h3>${esc(a.no)}<span>${a.t ? '(' + esc(a.t) + ')' : ''}</span></h3>
+      ${lv ? `<span class="stars" title="출제 중요도">${'★'.repeat(lv)}${'☆'.repeat(3 - lv)}</span>` : ''}
+      ${a.f ? '<span class="chip warn">2027. 3. 16. 시행 개정 포함</span>' : ''}
+    </header>
+    <div class="txt">${a.p.map(p => `<p class="${/^\[|^</.test(p) ? 'hist' : ''}">${esc(p)}</p>`).join('')}</div>
+    ${pts.map(p => pointBody(p)).join('')}
+    <div class="acts">
+      <button class="rd" data-read="${lid}|${a.k}" aria-label="회독 표시">${[1,2,3].map(i => `<i class="${r >= i ? 'on' : ''}"></i>`).join('')}<span>${r ? r + '회독' : '회독 체크'}</span></button>
+      <button data-fav="${lid}|${a.k}" aria-pressed="${!!fav}">${fav ? '★ 즐겨찾기' : '☆ 즐겨찾기'}</button>
+      ${gq ? `<button class="gqb" data-gq="${lid}|${a.k}">기출 ${gq.length}문항</button>` : ''}
+      ${a.s ? `<button data-sub="${lid}|${a.k}">관련 시행령·시행규칙 ${a.s.length}</button>` : ''}
+      <button data-memo="${lid}|${a.k}" aria-expanded="${!!memo}">${memo ? '메모 보기' : '메모'}</button>
+    </div>
+    ${gq ? `<div class="gqbox" id="gqb-${lid}-${a.k}" hidden>${gq.map(id => { const [r, s2, n] = id.split('-'); return `<button data-gopen="${id}">제${r}회 ${s2}교시 ${n}번 <small>${esc((GIDX.tp || {})[id] || '')}</small></button>`; }).join('')}</div>` : ''}
+    <div class="subbox" id="sb-${lid}-${a.k}" hidden></div>
+    <div class="memo" id="mm-${lid}-${a.k}" ${memo ? '' : 'hidden'}><textarea id="ta-${noteId(lid, a.k)}" data-note="${lid}|${a.k}" rows="3" placeholder="이 조문에 대한 내 정리, 헷갈린 점, 기출 연결을 적어 두세요.">${esc(memo ? memo.t : '')}</textarea><small>입력하면 자동으로 저장됩니다.</small></div>
+  </article>`;
+}
+function pointBody(p){
+  return `<div class="pt"><p class="pth"><span>출제 포인트</span>${esc(p.t)}</p>${p.P.map(x => `<p>${md(x)}</p>`).join('')}${p.T ? `<p class="trap"><b>함정</b> ${md(p.T)}</p>` : ''}
+  <div class="oxs">${p.O.map((o, i) => `<div class="ox" data-oxid="${p.id}~${i}"><p>${esc(o.q)}</p><div class="oxb"><button data-ans="O">O</button><button data-ans="X">X</button></div><p class="oxe" hidden></p></div>`).join('')}</div></div>`;
+}
+function pointCard(p){
+  const P = prog(), key = `${p.law}:${p.k}`, r = P.r[key] || 0;
+  const memo = St.docs[noteId(p.law, p.k)];
+  return `<article class="art key" id="a-${p.law}-${p.k}"><header><h3>${esc(artLabel(p.law, p.k))}<span>${esc(p.t)}</span></h3><span class="stars">${'★'.repeat(p.lv)}${'☆'.repeat(3 - p.lv)}</span></header>
+    ${pointBody(p)}
+    <div class="acts"><button class="rd" data-read="${p.law}|${p.k}">${[1,2,3].map(i => `<i class="${r >= i ? 'on' : ''}"></i>`).join('')}<span>${r ? r + '회독' : '회독 체크'}</span></button><button data-memo="${p.law}|${p.k}">${memo ? '메모 보기' : '메모'}</button></div>
+    <div class="memo" id="mm-${p.law}-${p.k}" ${memo ? '' : 'hidden'}><textarea id="ta-${noteId(p.law, p.k)}" data-note="${p.law}|${p.k}" rows="3" placeholder="내 정리">${esc(memo ? memo.t : '')}</textarea><small>입력하면 자동으로 저장됩니다.</small></div></article>`;
+}
+
+/* --- OX 반복 --- */
+function drillPool(scope, how){
+  const O = oxs();
+  let pool = allOX().filter(x => scope === 'all' ? true : scope === 'ip' ? x.p.law !== 'civil' : x.p.law === scope);
+  if (how === 'wrong') pool = pool.filter(x => O[x.id] && O[x.id][2] === 0);
+  else if (how === 'new') pool = pool.filter(x => !O[x.id]);
+  pool.sort(() => Math.random() - .5);
+  return pool;
+}
+function drill(){
+  const d = st.drill;
+  if (!d || !d.deck.length || d.i >= d.deck.length){
+    const O = oxs(), all = allOX();
+    const wrongN = all.filter(x => O[x.id] && O[x.id][2] === 0).length, newN = all.filter(x => !O[x.id]).length;
+    app.innerHTML = `<div class="sec-h" style="margin-top:0"><h2>OX 반복</h2><p>출제 포인트에서 뽑은 ${all.length}개 지문</p></div>
+    ${d && d.deck.length ? `<div class="panel" style="margin-bottom:16px">방금 ${d.deck.length}문항 중 <b>${d.ok}</b>문항을 맞혔습니다. 틀린 지문은 ‘틀린 것만’으로 다시 돌려 보세요.</div>` : ''}
+    <form class="drillform panel" id="drillform"><fieldset><legend>범위</legend>${[['all','전체'],['ip','산업재산권법'],['patent','특허법'],['tm','상표법'],['design','디자인보호법'],['treaty','조약'],['civil','민법']].map(([k,t],i) => `<label><input type="radio" name="scope" value="${k}" ${i ? '' : 'checked'}> ${t}</label>`).join('')}</fieldset>
+    <fieldset><legend>순서</legend><label><input type="radio" name="how" value="mix" checked> 무작위</label><label><input type="radio" name="how" value="new"> 안 풀어본 것 (${newN})</label><label><input type="radio" name="how" value="wrong"> 최근에 틀린 것 (${wrongN})</label></fieldset>
+    <fieldset><legend>문항 수</legend><label><input type="radio" name="n" value="20" checked> 20</label><label><input type="radio" name="n" value="40"> 40</label><label><input type="radio" name="n" value="999"> 전부</label></fieldset>
+    <button class="btn pri" id="drillgo" type="submit">시작하기</button></form>`;
+    return;
+  }
+  const x = d.deck[d.i], O = oxs(), h = O[x.id];
+  app.innerHTML = `<div class="drill"><p class="dmeta"><span>${d.i + 1} / ${d.deck.length}</span><span>${esc(LAWNAME[x.p.law])} · ${esc(artLabel(x.p.law, x.p.k))} · ${esc(x.p.t)}</span>${h ? `<span>지난 기록 ${h[0]}승 ${h[1]}패</span>` : ''}</p>
+    <p class="dq">${esc(x.q)}</p>
+    <div class="dbtn"><button class="btn big" data-dans="O" ${d.shown ? 'disabled' : ''}>O</button><button class="btn big" data-dans="X" ${d.shown ? 'disabled' : ''}>X</button></div>
+    ${d.shown ? `<div class="dres ${d.last ? 'ok' : 'ng'}"><b>${d.last ? '정답' : '오답'} · 답은 ${x.a}</b><p>${esc(x.e)}</p><details><summary>출제 포인트 다시 보기</summary>${x.p.P.map(t => `<p>${md(t)}</p>`).join('')}</details><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn pri" id="dnext">${d.i + 1 < d.deck.length ? '다음 지문 →' : '결과 보기'}</button>${['patent','tm','design','civil'].includes(x.p.law) ? `<button class="btn" data-jump="${x.p.law}|${x.p.k}">조문 보기</button>` : ''}</div></div>` : ''}
+    <p class="dkeys">키보드: O · X 키로 답하고 Enter로 다음</p></div>`;
+}
+
+/* --- 실전 모의고사 --- */
+const NUM = ['①','②','③','④','⑤'];
+const setOf = id => EXAMS.find(s => s.id === id);
+function examHome(){
+  const ex = St.get('exam', {});
+  app.innerHTML = `<div class="sec-h" style="margin-top:0"><h2>실전 모의고사</h2><p>5지선다 · 과목당 40문항 · 70분 · 과목별 100점 환산</p></div>
+  <div class="grid g4">${EXAMS.filter(s => !s.g).map(s => { const r = ex[s.id]; return `<div class="panel exset"><h3>${esc(s.title)}</h3><p style="color:var(--mut);margin:.3em 0 .8em">${s.subjects.map(x => `${x.session} ${x.name} ${x.qs.length}문항`).join(' · ')}</p>${r ? `<p>최고 평균 <b>${r.best}점</b> · 최근 ${r.last}점 (${esc(r.date || '')})</p>` : '<p style="color:var(--mut)">아직 풀지 않았습니다.</p>'}
+    <fieldset class="seg"><legend>범위</legend>${[['both','1·2교시 80문항'],['ip','1교시 산업재산권법'],['civil','2교시 민법개론']].map(([k,t],i) => `<label><input type="radio" name="rg-${s.id}" value="${k}" ${i ? '' : 'checked'}> ${t}</label>`).join('')}</fieldset>
+    <fieldset class="seg"><legend>방식</legend><label><input type="radio" name="md-${s.id}" value="exam" checked> 실전(시간 제한·제출 후 채점)</label><label><input type="radio" name="md-${s.id}" value="study"> 학습(바로 해설)</label></fieldset>
+    <button class="btn pri" data-start="${s.id}" style="margin-top:10px;width:100%">시작하기</button></div>`; }).join('')}
+    <div class="panel"><h3>실제 기출로 풀기</h3><p style="color:var(--mut)">제1회는 출제 포인트로 새로 만든 문제입니다. 제59~63회 실제 기출은 <a href="#past">기출 정리</a>에서 같은 방식(실전·학습 모드, OMR, 오답 다시 풀기)으로 풀 수 있습니다.</p></div></div>`;
+}
+function startExam(id, range, mode){
+  const s = setOf(id);
+  const keys = range === 'both' ? ['ip','civil'] : [range];
+  st.exam = {id, keys, cur:0, idx:0, ans:{}, mode, left: s.subjects.find(x => x.key === keys[0]).min * 60, deck:null, done:false, shown:{}};
+  st.rv = null; st.view = 'exam'; if (location.hash !== '#exam') history.replaceState(null, '', '#exam'); render();
+}
+const exDeck = e => e.deck || setOf(e.id).subjects.find(x => x.key === e.keys[e.cur]).qs.map((q, i) => ({k:e.keys[e.cur], i}));
+const exQ = (e, d) => setOf(e.id).subjects.find(x => x.key === d.k).qs[d.i];
+function exam(){
+  const e = st.exam; if (!e) return examHome();
+  if (e.done) return examResult();
+  const deck = exDeck(e); if (e.idx >= deck.length) e.idx = deck.length - 1;
+  const d = deck[e.idx], q = exQ(e, d), qid = `${d.k}-${d.i}`, pick = e.ans[qid];
+  const study = e.mode === 'study', shown = study && pick !== undefined;
+  const subj = setOf(e.id).subjects.find(x => x.key === d.k);
+  const answered = deck.filter(x => e.ans[`${x.k}-${x.i}`] !== undefined).length;
+  app.innerHTML = `<div class="exbar"><b>${e.deck ? '오답 다시 풀기' : esc(subj.session + ' ' + subj.name)}</b><span>${answered} / ${deck.length} 표기</span>${e.mode === 'exam' && !e.deck ? `<span class="clock" id="clock">${fmt(e.left)}</span>` : '<span>학습 모드</span>'}<button class="btn" id="exquit">나가기</button></div>
+  <div class="exgrid"><section class="qcard">
+    <p class="qno">문 ${e.idx + 1}. <small>${esc(LAWNAME[q.law] || '')}${q.refs.length && (!q.tp || shown) ? ' · ' + q.refs.map(r => esc(refLabel(q.law, r))).join(', ') : ''}${q.tp ? ` · 기출 ${q.n}번` : ''}</small></p>
+    ${qHead(q)}
+    <ol class="opts${q.img && !shown ? ' imgo' : ''}">${q.o.map((o, i) => `<li><button class="opt${pick === i ? ' sel' : ''}${shown && okA(q, i) ? ' right' : ''}${shown && pick === i && !okA(q, i) ? ' wrong' : ''}" data-opt="${i}" ${shown ? 'disabled' : ''}><span>${NUM[i]}</span><span>${oT(q, o)}</span></button>${shown ? oeH(q, i) : ''}</li>`).join('')}</ol>${shown ? bxH(q) : ''}
+    ${shown && q.x ? `<p class="trap"><b>${q.tp ? '핵심' : '총평'}</b> ${esc(q.x)}</p>` : ''}${shown && q.aa ? `<p class="trap"><b>복수정답</b> ${ansTxt(q)} 모두 정답 처리</p>` : ''}
+    <div class="qnav"><button class="btn" id="qprev" ${e.idx ? '' : 'disabled'}>← 이전</button>${e.idx < deck.length - 1 ? '<button class="btn pri" id="qnext">다음 →</button>' : `<button class="btn gold" id="qsubmit">${e.deck ? '복습 끝내기' : '답안 제출'}</button>`}</div>
+  </section>
+  <aside class="omr" aria-label="답안 표기 현황"><p>OMR</p><div>${deck.map((x, n) => { const a = e.ans[`${x.k}-${x.i}`]; return `<button data-go="${n}" class="${n === e.idx ? 'cur' : ''}${a !== undefined ? ' on' : ''}">${n + 1}<i>${a !== undefined ? NUM[a] : ''}</i></button>`; }).join('')}</div>${e.mode === 'exam' && !e.deck ? '<button class="btn gold" id="qsubmit2" style="width:100%;margin-top:12px">답안 제출</button>' : ''}</aside></div>`;
+}
+const fmt = s => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+function submitExam(){
+  const e = st.exam;
+  if (e.deck){ st.exam = null; st.rv = st.lastRes; st.view = 'exam'; return render(); }
+  if (e.cur < e.keys.length - 1){ e.cur++; e.idx = 0; e.left = setOf(e.id).subjects.find(x => x.key === e.keys[e.cur]).min * 60; return render(); }
+  const s = setOf(e.id);
+  const sc = e.keys.map(k => { const sub = s.subjects.find(x => x.key === k); const c = sub.qs.filter((q, i) => okA(q, e.ans[`${k}-${i}`])).length; return {k, name:sub.name, c, t:sub.qs.length, pt: Math.round(c / sub.qs.length * 1000) / 10}; });
+  const avg = Math.round(sc.reduce((a, b) => a + b.pt, 0) / sc.length * 10) / 10;
+  const res = {id:e.id, keys:e.keys, ans:e.ans, sc, avg, mode:e.mode, full:e.keys.length === 2};
+  if (e.mode === 'exam'){
+    const ex = St.get('exam', {}); const p = ex[e.id] || {};
+    const t = new Date();
+    ex[e.id] = {best: Math.max(avg, p.best || 0), last: avg, date:`${t.getMonth() + 1}/${t.getDate()}`, wrong: sc.flatMap(x => s.subjects.find(y => y.key === x.k).qs.map((q, i) => okA(q, e.ans[`${x.k}-${i}`]) ? null : `${x.k}-${i}`).filter(Boolean))};
+    St.put('exam', ex);
+    act(0, sc.reduce((a, x) => a + x.c, 0), Object.keys(e.ans).length);
+  }
+  st.lastRes = res; st.rv = res; st.exam = null; render();
+}
+function examResult(){
+  const res = st.rv, s = setOf(res.id);
+  const items = res.keys.flatMap(k => s.subjects.find(x => x.key === k).qs.map((q, i) => ({k, i, q, a: res.ans[`${k}-${i}`]})));
+  const wrong = items.filter(x => !okA(x.q, x.a));
+  const pass = res.full && res.avg >= 60 && res.sc.every(x => x.pt >= 40);
+  const f = st.rvf || 'wrong';
+  const list = f === 'all' ? items : f === 'wrong' ? wrong : items.filter(x => x.k === f);
+  app.innerHTML = `<div class="verdict"><div class="stamp ${res.full ? (pass ? 'pass' : 'fail') : 'part'}">${res.full ? (pass ? '합격' : '불합격') : '부분'}<small>${res.full ? (pass ? '합격선 통과' : '합격선 미달') : '한 교시만 응시'}</small></div>
+    <div><p class="avg">${res.avg}<small>점 평균</small></p><p style="color:var(--mut)">${items.length}문항 중 ${items.length - wrong.length}문항 정답 · ${res.mode === 'exam' ? '실전 모드' : '학습 모드'} · 자연과학개론 제외 2과목 기준</p></div></div>
+  <div class="sbars">${res.sc.map(x => `<div class="sb"><span>${esc(x.name)}${x.pt < 40 ? ' <em class="chip warn">과락</em>' : ''}</span><span class="track"><i style="width:${x.pt}%"></i></span><span><b>${x.pt}</b>점 · ${x.c}/${x.t}</span></div>`).join('')}</div>
+  <div class="row"><button class="btn pri" id="retry" ${wrong.length ? '' : 'disabled'}>오답만 다시 풀기 (${wrong.length})</button><button class="btn" id="exback">${res.id[0] === 'g' ? '기출 목록' : '회차 목록'}</button></div>
+  <div class="filters" style="margin-top:22px">${[['wrong',`오답 ${wrong.length}`],['all',`전체 ${items.length}`]].concat(res.keys.map(k => [k, s.subjects.find(x => x.key === k).name])).map(([k, t]) => `<button data-rvf="${k}" aria-pressed="${f === k}">${esc(t)}</button>`).join('')}</div>
+  <div class="rvlist">${list.map(x => { const n = items.indexOf(x) + 1; const mid = `q-${res.id}-${x.k}-${x.i}`; const memo = St.docs['n-' + mid];
+    return `<article class="rv${okA(x.q, x.a) ? '' : ' bad'}"><p class="qno">${n}. <small>${x.a === undefined ? '안 풂' : okA(x.q, x.a) ? '맞힘' : '틀림'} · ${esc(LAWNAME[x.q.law] || '')}${x.q.tp ? ' · ' + esc(x.q.tp) : ''}</small></p>${qHead(x.q)}
+    <ol class="opts${x.q.img && x.q.bx ? ' imgo' : ''}">${x.q.o.map((o, i) => `<li><div class="opt${okA(x.q, i) ? ' right' : ''}${i === x.a && !okA(x.q, i) ? ' wrong' : ''}"><span>${NUM[i]}</span><span>${oT(x.q, o)}${okA(x.q, i) ? ' <em class="tag">정답</em>' : i === x.a ? ' <em class="tag">내 답</em>' : ''}</span></div>${oeH(x.q, i)}</li>`).join('')}</ol>${bxH(x.q)}
+    ${x.q.x ? `<p class="trap"><b>${x.q.tp ? '핵심' : '총평'}</b> ${esc(x.q.x)}</p>` : ''}
+    <div class="acts">${x.q.tp ? refBtns(x.q) : ['patent','tm','design','civil'].includes(x.q.law) && x.q.refs[0] && !/ /.test(x.q.refs[0]) ? `<button data-jump="${x.q.law}|${esc(x.q.refs[0])}">관련 조문 보기</button>` : ''}<button data-memo="q|${mid}">${memo ? '메모 보기' : '메모'}</button></div>
+    <div class="memo" id="mm-q-${mid}" ${memo ? '' : 'hidden'}><textarea id="ta-n-${mid}" data-note="q|${mid}" rows="2" placeholder="이 문제에서 헷갈린 점">${esc(memo ? memo.t : '')}</textarea></div></article>`; }).join('') || '<p class="lead">해당하는 문제가 없습니다.</p>'}</div>`;
+}
+
+/* --- 기출 정리 --- */
+const PLAW = [['patent','특허'],['utility','실용신안'],['tm','상표'],['design','디자인'],['treaty','조약']];
+const CAREA = ['총칙','물권','채권'];
+async function past(){
+  app.innerHTML = '<p class="lead" id="boot">기출 자료를 불러오는 중…</p>';
+  const G = await gidx();
+  if (st.view !== 'past') return;
+  if (st.pv) return pastList(G);
+  const ex = St.get('exam', {});
+  const rs = G.sets.map(x => x.r).sort((a, b) => a - b);
+  const D = G.dist;
+  const cell = (r, k, law) => (D[r] && D[r][k] && D[r][k][law]) || 0;
+  const ents = Object.entries(St.docs).filter(([k]) => k.startsWith('g-')).map(([k, v]) => ({id:k, ...v})).sort((a, b) => (b.r - a.r) || (a.n - b.n));
+  const f = st.pastF;
+  const shown = f ? ents.filter(x => x.law === f) : ents;
+  const byLaw = {}; ents.forEach(x => byLaw[x.law] = (byLaw[x.law] || 0) + 1);
+  const total = G.sets.reduce((a, x) => a + x.subs.reduce((b, y) => b + y.n, 0), 0);
+  app.innerHTML = `<div class="sec-h" style="margin-top:0"><h2>기출 정리</h2><p>제${rs[0]}회(${G.sets.find(x => x.r === rs[0]).year})~제${rs[rs.length - 1]}회 · 1교시 산업재산권법 · 2교시 민법개론 · ${total}문항 해설</p></div>
+  <div class="grid gsets">${G.sets.map(x => { const rec = ex['g' + x.r]; const self = x.subs.reduce((a, y) => a + y.self, 0);
+    return `<div class="panel exset gset"><h3>제${x.r}회 <small>${x.year}</small></h3>
+      <p class="mut">${x.subs.map(y => `${y.key === 'ip' ? '1교시' : '2교시'} ${y.n}문항`).join(' · ')}${self ? ` · 직접 풀이 ${self}문항` : ''}</p>
+      ${rec ? `<p>최고 평균 <b>${rec.best}점</b> · 최근 ${rec.last}점 (${esc(rec.date || '')})</p>` : '<p class="mut">아직 풀지 않았습니다.</p>'}
+      <fieldset class="seg"><legend>범위</legend>${[['both','1·2교시'],['ip','1교시'],['civil','2교시']].filter(([k]) => k === 'both' ? x.subs.length === 2 : x.subs.some(y => y.key === k)).map(([k, t], i) => `<label><input type="radio" name="rg-g${x.r}" value="${k}" ${i ? '' : 'checked'}> ${t}</label>`).join('')}</fieldset>
+      <fieldset class="seg"><legend>방식</legend><label><input type="radio" name="md-g${x.r}" value="exam" checked> 실전 70분</label><label><input type="radio" name="md-g${x.r}" value="study"> 학습(바로 해설)</label></fieldset>
+      <button class="btn pri" data-start="g${x.r}" style="width:100%">CBT로 풀기</button>
+      <div class="two">${x.subs.map(y => `<button class="btn" data-pv="${x.r}|${y.key}">${y.key === 'ip' ? '1교시' : '2교시'} 해설 보기</button>`).join('')}</div>
+      <p class="src">${esc(x.note)}</p></div>`; }).join('')}</div>
+  <div class="sec-h"><h2>출제 분석</h2><p>문항별 근거 조문 태그 기준 · 표의 숫자는 문항 수</p></div>
+  <div class="grid g2a">
+    <div class="panel tblwrap"><table class="dist"><caption>1교시 산업재산권법 — 법별 문항 수</caption><thead><tr><th scope="col">법</th>${rs.map(r => `<th scope="col">${r}회</th>`).join('')}<th scope="col">평균</th></tr></thead>
+      <tbody>${PLAW.map(([k, t]) => { const v = rs.map(r => cell(r, 'ip', k)); return `<tr><th scope="row">${t}</th>${v.map(n => `<td>${n || '·'}</td>`).join('')}<td><b>${(v.reduce((a, b) => a + b, 0) / rs.length).toFixed(1)}</b></td></tr>`; }).join('')}</tbody></table>
+      <table class="dist"><caption>2교시 민법개론 — 편별 문항 수</caption><thead><tr><th scope="col">편</th>${rs.map(r => `<th scope="col">${r}회</th>`).join('')}<th scope="col">평균</th></tr></thead>
+      <tbody>${CAREA.map(k => { const v = rs.map(r => cell(r, 'civil', k)); return `<tr><th scope="row">${k}</th>${v.map(n => `<td>${n || '·'}</td>`).join('')}<td><b>${(v.reduce((a, b) => a + b, 0) / rs.length).toFixed(1)}</b></td></tr>`; }).join('')}</tbody></table></div>
+    <div class="panel"><h3 style="font-size:18px">빈출 조문</h3><p class="mut" style="margin:.2em 0 .6em">여러 문항의 근거가 된 조문입니다. 누르면 학습지의 그 조문으로 갑니다.</p>
+      <div class="toprefs">${G.top.slice(0, 24).map(([key, c]) => { const [lw, k] = key.split(':'); return `<button data-jump="${lw}|${esc(k)}"><span>${esc(LAWNAME[lw])}</span> ${esc(artLabel(lw, k))} <b>${c}</b></button>`; }).join('')}</div></div>
+  </div>
+  <div class="sec-h"><h2>내 기출 오답 기록장</h2><p>다른 회차를 풀거나 다시 틀린 문항을 직접 적어 두는 곳</p></div>
+  <form class="panel gform" id="gform"><h3>오답 기록 추가</h3>
+    <div class="gf"><label>회차<select id="g-r">${Array.from({length:12}, (_, i) => 63 - i).map(r => `<option value="${r}">제${r}회</option>`).join('')}</select></label>
+    <label>교시<select id="g-s"><option value="1">1교시 산업재산권법</option><option value="2">2교시 민법개론</option></select></label>
+    <label>문항<input id="g-n" type="number" min="1" max="40" inputmode="numeric" placeholder="번호"></label>
+    <label>법<select id="g-l">${['patent','tm','design','utility','treaty','civil'].map(k => `<option value="${k}">${LAWNAME[k]}</option>`).join('')}</select></label>
+    <label>관련 조문<input id="g-k" placeholder="예: 52 또는 52의2"></label></div>
+    <label class="full">쟁점·내가 틀린 이유<textarea id="g-t" rows="3" placeholder="예: 분할출원 시기 — 특허결정 후 3개월이지만 설정등록 전까지로 제한되는 점을 놓침"></textarea></label>
+    <button class="btn pri" type="submit">기록 추가</button></form>
+  <div class="filters" style="margin-top:20px"><button data-pf="" aria-pressed="${!f}">전체 ${ents.length}</button>${Object.entries(byLaw).map(([k, v]) => `<button data-pf="${k}" aria-pressed="${f === k}">${esc(LAWNAME[k] || k)} ${v}</button>`).join('')}</div>
+  <div class="glist">${shown.map(x => `<div class="gi"><b>제${x.r}회 ${x.s}교시 ${x.n ? x.n + '번' : ''}</b><span class="chip">${esc(LAWNAME[x.law] || x.law)}${x.k ? ' 제' + esc(x.k) + '조' : ''}</span><p>${esc(x.t)}</p><div class="acts">${x.r >= 59 && x.r <= 63 && x.n ? `<button data-gopen="${x.r}-${x.s}-${x.n}">해설 보기</button>` : ''}${x.k && ['patent','tm','design','civil'].includes(x.law) ? `<button data-jump="${x.law}|${esc(String(x.k).replace('의', '-'))}">조문 보기</button>` : ''}<button data-gdel="${x.id}">삭제</button></div></div>`).join('') || '<p class="lead">아직 기록이 없습니다.</p>'}</div>`;
+}
+async function pastList(G){
+  const {r, k} = st.pv; const s = await gset(r); if (st.view !== 'past' || !st.pv) return;
+  const sub = s.subjects.find(x => x.key === k); if (!sub){ st.pv = null; return past(); }
+  const f = st.pv.f || '';
+  const laws = {}; sub.qs.forEach(q => { const lk = k === 'civil' ? (q.refs.find(x => !x.includes(' ')) ? CAREA[[184, 372, 9999].findIndex(m => parseInt(q.refs.find(x => !x.includes(' '))) <= m)] : '기타') : q.law; q._g = lk; laws[lk] = (laws[lk] || 0) + 1; });
+  const list = f ? sub.qs.filter(q => q._g === f) : sub.qs;
+  const other = s.subjects.find(x => x.key !== k);
+  const lbl = lk => k === 'civil' ? lk : (LAWNAME[lk] || lk);
+  app.innerHTML = `<div class="pvhead"><button class="btn" data-pv="">← 기출 목록</button><div><p class="ver">제${r}회 (${esc(String(s.title.match(/\d{4}/) || ''))}) · ${sub.session}</p><h2>${esc(sub.name)} 기출 해설</h2></div>${other ? `<button class="btn" data-pv="${r}|${other.key}" style="margin-left:auto">${other.session} ${esc(other.name)} →</button>` : ''}</div>
+  <p class="src">${esc(s.note)}</p>
+  <div class="filters" style="margin-top:12px"><button data-pvf="" aria-pressed="${!f}">전체 ${sub.qs.length}</button>${Object.entries(laws).map(([lk, n]) => `<button data-pvf="${lk}" aria-pressed="${f === lk}">${esc(lbl(lk))} ${n}</button>`).join('')}<button data-pvh="1" aria-pressed="${st.pvHide}" style="margin-left:auto">${st.pvHide ? '정답·해설 가리는 중' : '정답·해설 가리기'}</button></div>
+  <div class="rvlist${st.pvHide ? ' hide' : ''}">${list.map(q => { const i = sub.qs.indexOf(q); const mid = `q-${s.id}-${k}-${i}`; const memo = St.docs['n-' + mid];
+    return `<article class="rv" id="gq-${r}-${k}-${q.n}"><p class="qno">${q.n}. <small>${esc(lbl(q._g))} · ${esc(q.tp)}${q.self ? ' · <em class="chip warn">정답 직접 풀이</em>' : ''}${q.aa ? ' · <em class="chip">복수정답</em>' : ''}</small></p>${qHead(q)}
+    <ol class="opts${q.img && q.bx ? ' imgo' : ''}">${q.o.map((o, j) => `<li><div class="opt${okA(q, j) ? ' right' : ''}"><span>${NUM[j]}</span><span>${oT(q, o)}${okA(q, j) ? ' <em class="tag">정답</em>' : ''}</span></div>${oeH(q, j)}</li>`).join('')}</ol>${bxH(q)}
+    ${q.x ? `<p class="trap"><b>핵심</b> ${esc(q.x)}</p>` : ''}
+    <div class="acts">${st.pvHide ? `<button data-open="1">정답·해설 보기</button>` : ''}${refBtns(q)}<button data-memo="q|${mid}">${memo ? '메모 보기' : '메모'}</button></div>
+    <div class="memo" id="mm-q-${mid}" ${memo ? '' : 'hidden'}><textarea id="ta-n-${mid}" data-note="q|${mid}" rows="2" placeholder="이 문제에서 헷갈린 점">${esc(memo ? memo.t : '')}</textarea></div></article>`; }).join('')}</div>`;
+  if (st.pv.focus){ const el = document.getElementById(`gq-${r}-${k}-${st.pv.focus}`); st.pv.focus = 0; if (el){ el.classList.add('open'); el.scrollIntoView({block:'start'}); el.classList.add('flash'); } }
+}
+
+/* --- 학습 통계: 날짜와 기기마다 푼 수를 적어 둠. 값은 [문제, 맞힘, OX, 맞힘, 회독] --- */
+const today = () => { const t = new Date(); return Math.floor((t - t.getTimezoneOffset() * 6e4) / 864e5); };
+const DEV = (() => { try { let d = localStorage.getItem('ptl-dev'); if (!d) localStorage.setItem('ptl-dev', d = Math.random().toString(36).slice(2, 7)); return d; } catch(e){ return 'x'; } })();
+function act(i, ok, n = 1){ if (!n) return; const A = St.get('act', {}), k = `${today()}|${DEV}`, v = A[k] || [0, 0, 0, 0, 0]; v[i] += n; if (ok && i < 4) v[i + 1] += +ok; A[k] = v; St.put('act', A); }
+function statV(){
+  const by = {}; Object.entries(St.get('act', {})).forEach(([k, v]) => { const d = +k.split('|')[0], t = by[d] ||= [0, 0, 0, 0, 0]; v.forEach((n, i) => t[i] += n); });
+  const t = today(), sum = v => v ? v[0] + v[2] + v[4] : 0, days = Array.from({length:14}, (_, i) => t - 13 + i), mx = Math.max(1, ...days.map(d => sum(by[d])));
+  const wk = days.slice(7).map(d => by[d]).filter(Boolean).reduce((a, v) => a.map((n, i) => n + v[i]), [0, 0, 0, 0, 0]); let run = 0; for (let d = by[t] ? t : t - 1; by[d]; d--) run++;
+  const say = d => { const v = by[d] || [0, 0, 0, 0, 0], x = new Date(d * 864e5); return `${x.getUTCMonth() + 1}. ${x.getUTCDate()}.(${'일월화수목금토'[x.getUTCDay()]}) 문제 ${v[0]}개, OX ${v[2]}개, 조문 회독 ${v[4]}개`; };
+  const O = oxs(), P = prog();
+  const rows = LAWS.map(l => { const pts = POINTS.filter(p => l.virtual ? p.law === 'utility' || p.law === 'treaty' : p.law === l.id), ox = pts.flatMap(p => p.O.map((o, i) => `${p.id}~${i}`)), tr = ox.filter(i => O[i]); return {n:l.name, rd:pts.filter(p => P.r[`${p.law}:${p.k}`]).length, all:pts.length, tr:tr.length, ox:ox.length, ok:tr.filter(i => O[i][2] === 1).length}; });
+  return `<div class="sec-h" style="margin-top:0"><h2>학습 통계</h2><p>문제, OX, 조문 회독을 날짜별로 셉니다</p></div>
+  <div class="grid g4"><div class="panel stat"><span>오늘 공부한 수</span><b>${sum(by[t])}</b></div><div class="panel stat"><span>최근 7일</span><b>${sum(wk)}</b></div><div class="panel stat"><span>7일 문제 정답률</span><b>${wk[0] ? pct(wk[1], wk[0]) + '%' : '-'}</b></div><div class="panel stat"><span>연속 학습일</span><b>${run}일</b></div></div>
+  <div class="panel" style="margin-top:14px"><div class="bars" role="group" aria-label="최근 14일 학습량">${days.map(d => `<button type="button" data-day="${esc(say(d))}" title="${esc(say(d))}" aria-label="${esc(say(d))}"><em>${sum(by[d]) && (d === t || sum(by[d]) === mx) ? sum(by[d]) : ''}</em><i style="height:${sum(by[d]) ? Math.max(4, sum(by[d]) / mx * 100) : 0}%"></i><span>${new Date(d * 864e5).getUTCDate()}</span></button>`).join('')}</div>
+  <p class="mut" id="daysay" aria-live="polite" style="margin:10px 0 0;font-size:14px">${sum(wk) || run ? '막대를 누르면 그날 기록이 나옵니다.' : '문제를 풀거나 조문을 회독하면 오늘부터 여기에 쌓입니다.'}</p></div>
+  <div class="panel tblwrap" style="margin-top:14px"><table class="dist"><thead><tr><th scope="col" style="text-align:left">과목</th><th scope="col">핵심 조문 회독</th><th scope="col">OX 푼 수</th><th scope="col">OX 정답률</th></tr></thead><tbody>${rows.map(x => `<tr><th scope="row">${esc(x.n)}</th><td>${x.rd} / ${x.all}</td><td>${x.tr} / ${x.ox}</td><td>${x.tr ? `<b>${pct(x.ok, x.tr)}%</b>` : '-'}</td></tr>`).join('')}</tbody></table></div>`;
+}
+/* 기록 옮기기: 저장된 기록을 압축한 글 한 덩어리로 */
+const b64 = u => { let o = ''; for (let i = 0; i < u.length; i += 32768) o += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(o); };
+async function packRec(){ const buf = new TextEncoder().encode(JSON.stringify({v:1, d:St.docs})); return 'PTL1:' + b64(new Uint8Array(await new Response(new Blob([buf]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer())); }
+const recN = D => { let n = 0; Object.entries(D).forEach(([k, v]) => { if (k === 'ox') n += Object.keys(v).length; else if (/^[ng]-/.test(k)) n++; else if (k === 'prog') n += Object.keys(v.r || {}).length + Object.keys(v.f || {}).length; else if (k === 'exam') n += Object.keys(v).length; }); return n; };
+const moveV = () => `<div class="sec-h"><h2>기록 옮기기</h2><p>회독, OX, 메모, 모의고사 기록을 앱으로 가져갑니다</p></div>
+  <div class="panel"><p style="margin:0 0 12px">홈 화면에 설치하는 앱으로 기록을 옮길 때 씁니다. 버튼을 눌러 복사한 뒤, 앱의 ‘계정·앱’ 화면에 붙여 넣으세요.</p><button class="btn" id="recout">기록 코드 복사 (${recN(St.docs)}개)</button><textarea class="inp" id="rectx" rows="4" readonly hidden aria-label="기록 코드" style="margin-top:12px;font-size:13px"></textarea></div>`;
+const NOTE_TAIL = moveV;
+
+/* --- 풀던 시험: 창을 닫아도 이어서 풀기 --- */
+const RUNK = () => 'ptl-run';
+const runSave = () => { try { st.exam ? localStorage.setItem(RUNK(), JSON.stringify(st.exam)) : localStorage.removeItem(RUNK()); } catch(e){} };
+async function runLoad(){
+  let e; try { e = JSON.parse(localStorage.getItem(RUNK())); } catch(x){} if (!e || st.exam || typeof e.id !== 'string' || !Array.isArray(e.keys)) return;
+  try { if (e.id[0] === 'g') await gset(+e.id.slice(1)); if (!st.exam && setOf(e.id) && e.keys.every(k => setOf(e.id).subjects.some(x => x.key === k))) st.exam = e; } catch(x){}
+}
+addEventListener('pagehide', () => runSave());
+const runV = () => st.exam ? `<div class="panel gcta"><div><b style="font-family:var(--serif)">풀던 시험이 있습니다</b><p class="mut" style="margin:.2em 0 0">${esc((setOf(st.exam.id) || {}).title || '')} ${Object.keys(st.exam.ans).length}문항 표기${st.exam.mode === 'exam' && !st.exam.deck ? `, 남은 시간 ${fmt(st.exam.left)}` : ''}</p></div><a class="btn pri" href="#exam">이어서 풀기</a></div>` : '';
+
+/* --- 내 노트 --- */
+function notes(){
+  const q = st.notesQ.trim();
+  const P = prog();
+  const memo = Object.entries(St.docs).filter(([k]) => k.startsWith('n-')).map(([k, v]) => ({id:k, ...v})).filter(x => !q || (x.t || '').includes(q)).sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  const favs = Object.keys(P.f).filter(k => P.f[k]);
+  const O = oxs(); const wrongOX = allOX().filter(x => O[x.id] && O[x.id][2] === 0);
+  app.innerHTML = `${statV()}
+  <div class="sec-h"><h2>내 노트</h2><p>메모 ${memo.length} · 즐겨찾기 ${favs.length} · 최근 틀린 OX ${wrongOX.length}</p></div>
+  <div class="row"><label class="srch" style="flex:1"><span>메모 검색</span><input id="nq" type="search" value="${esc(q)}" placeholder="메모 내용으로 찾기"></label><button class="btn" id="mdcopy">메모 전체를 Markdown으로 복사</button></div>
+  <div id="notelist" class="glist">${memo.map(x => `<div class="gi"><b>${esc(x.label || x.id)}</b><p>${esc(x.t)}</p><div class="acts">${x.law && x.k && ['patent','tm','design','civil'].includes(x.law) ? `<button data-jump="${x.law}|${esc(x.k)}">조문으로</button>` : ''}</div></div>`).join('') || '<p class="lead">아직 메모가 없습니다. 학습지의 조문이나 모의고사 해설에서 ‘메모’를 누르면 여기에 모입니다.</p>'}</div>
+  <div class="sec-h"><h2>즐겨찾기 조문</h2></div>
+  <div class="filters">${favs.map(k => { const [l, a] = k.split(':'); return `<button data-jump="${l}|${a}">${esc(LAWNAME[l] || l)} ${esc(artLabel(l, a))}</button>`; }).join('') || '<p style="color:var(--mut)">조문 카드의 ☆을 누르면 모입니다.</p>'}</div>
+  <div class="sec-h"><h2>최근에 틀린 OX</h2></div>
+  <div class="glist">${wrongOX.slice(0, 60).map(x => `<div class="gi"><b>${esc(LAWNAME[x.p.law])} · ${esc(x.p.t)}</b><p>${esc(x.q)} <b>→ ${x.a}</b></p><p style="color:var(--mut)">${esc(x.e)}</p></div>`).join('') || '<p style="color:var(--mut)">없습니다.</p>'}</div>${NOTE_TAIL()}`;
+}
+
+/* ---------- render & routing ---------- */
+const VIEWS = {home, study, drill, exam: () => st.rv && !st.exam ? examResult() : exam(), past, notes};
+let clockT = null;
+async function render(){
+  document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === st.view ? 'page' : 'false'));
+  const cur = document.querySelector('nav.tabs a[aria-current=page]'), nw = cur && cur.parentElement; if (nw && (cur.offsetLeft < nw.scrollLeft || cur.offsetLeft + cur.offsetWidth > nw.scrollLeft + nw.clientWidth)) nw.scrollLeft = cur.offsetLeft - 20;
+  document.getElementById('dday').textContent = dday() >= 0 ? `D-${dday()}` : '시험 종료';
+  try { await VIEWS[st.view](); } catch(err) { app.innerHTML = `<p class="lead">자료를 불러오지 못했어요. 페이지를 새로고침해 주세요.</p>`; }
+  clearInterval(clockT); runSave();
+  if (st.view === 'exam' && st.exam && st.exam.mode === 'exam' && !st.exam.deck && !st.exam.done){
+    clockT = setInterval(() => { const e = st.exam; if (!e) return clearInterval(clockT); e.left = Math.max(0, e.left - 1); const c = document.getElementById('clock'); if (c){ c.textContent = fmt(e.left); c.classList.toggle('low', e.left < 300); } if (e.left % 5 === 0) runSave(); if (!e.left){ clearInterval(clockT); submitExam(); } }, 1000);
+  }
+}
+function route(){ const v = (location.hash || '#home').slice(1); if (v === 'past' && st.view !== 'past' && !st.pvKeep) st.pv = null; st.pvKeep = false; st.view = VIEWS[v] ? v : 'home'; render(); window.scrollTo(0, 0); }
+addEventListener('hashchange', route);
+
+/* ---------- events ---------- */
+function noteSave(el){
+  const [law, k] = el.dataset.note.split('|');
+  const id = law === 'q' ? 'n-' + k : noteId(law, k);
+  const t = el.value;
+  if (!t.trim()){ if (St.docs[id]) St.del(id); return; }
+  const qp = k.split('-');
+  const label = law === 'q' ? `${(setOf(qp[1]) || {}).title || '모의고사'} ${qp[2] === 'ip' ? '산업재산권법' : '민법개론'} ${+qp[3] + 1}번` : `${LAWNAME[law] || law} ${artLabel(law, k)}`;
+  St.put(id, {t, law: law === 'q' ? null : law, k: law === 'q' ? null : k, label, ts: Date.now()});
+}
+let noteT = {};
+app.addEventListener('input', ev => {
+  const el = ev.target;
+  if (el.dataset.note){ clearTimeout(noteT[el.id]); noteT[el.id] = setTimeout(() => noteSave(el), 500); }
+  if (el.id === 'q'){ clearTimeout(noteT.q); noteT.q = setTimeout(() => { st.qry = el.value; render().then(() => { const n = document.getElementById('q'); if (n){ n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }); }, 350); }
+  if (el.id === 'nq'){ clearTimeout(noteT.nq); noteT.nq = setTimeout(() => { st.notesQ = el.value; render().then(() => { const n = document.getElementById('nq'); if (n){ n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }); }, 350); }
+});
+app.addEventListener('submit', ev => {
+  ev.preventDefault();
+  if (ev.target.id === 'drillform'){
+    const fd = new FormData(ev.target);
+    const deck = drillPool(fd.get('scope'), fd.get('how')).slice(0, +fd.get('n'));
+    st.drill = {deck, i:0, ok:0, shown:false}; if (!deck.length){ st.drill = null; alertBox('조건에 맞는 지문이 없습니다.'); return; } render();
+  }
+  if (ev.target.id === 'gform'){
+    const v = id => document.getElementById(id).value.trim();
+    if (!v('g-t')){ document.getElementById('g-t').focus(); return; }
+    const id = 'g-' + Date.now().toString(36);
+    St.put(id, {r:+v('g-r'), s:+v('g-s'), n:+v('g-n') || 0, law:v('g-l'), k:v('g-k'), t:v('g-t'), ts:Date.now()});
+    render();
+  }
+});
+function alertBox(t){ const p = document.createElement('p'); p.className = 'panel'; p.textContent = t; app.prepend(p); setTimeout(() => p.remove(), 3000); }
+async function jump(lid, k){
+  const L = await law(lid); const a = L.arts[k]; if (!a) return;
+  st.lid = lid; st.filter = 'all'; st.qry = ''; st.unit = L.units.findIndex(u => u.arts.includes(a)); st.view = 'study';
+  if (location.hash !== '#study') history.replaceState(null, '', '#study');
+  await render();
+  const el = document.getElementById(`a-${lid}-${k}`); if (el){ el.scrollIntoView({block:'start'}); el.classList.add('flash'); }
+}
+function oxAnswer(id, ans){
+  const [pid, i] = id.split('~'); const p = POINTS.find(x => x.id === pid); const o = p.O[+i];
+  const ok = o.a === ans; const O = oxs(); const h = O[id] || [0, 0, 0]; O[id] = [h[0] + (ok ? 1 : 0), h[1] + (ok ? 0 : 1), ok ? 1 : 0]; St.put('ox', O); act(2, ok);
+  return {ok, o};
+}
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest('button'); if (!b) return;
+  const ds = b.dataset;
+  if (ds.goStudy){ st.lid = ds.goStudy; st.unit = +ds.unit || 0; st.filter = 'all'; st.qry = ''; location.hash = '#study'; if (st.view === 'study') render(); return; }
+  if (ds.lid){ st.lid = ds.lid; st.unit = 0; st.filter = 'all'; st.qry = ''; return render(); }
+  if (ds.unit !== undefined && b.closest('.studywrap')){ st.unit = +ds.unit; st.filter = 'all'; st.qry = ''; await render(); document.querySelector('.studyhead')?.scrollIntoView({block:'start'}); return; }
+  if (ds.filter){ st.filter = ds.filter; st.qry = ''; return render(); }
+  if (ds.read){ const [l, k] = ds.read.split('|'); const P = prog(); const key = `${l}:${k}`; P.r[key] = ((P.r[key] || 0) + 1) % 4; if (!P.r[key]) delete P.r[key]; else act(4); St.put('prog', P); const r = P.r[key] || 0; b.innerHTML = `${[1,2,3].map(i => `<i class="${r >= i ? 'on' : ''}"></i>`).join('')}<span>${r ? r + '회독' : '회독 체크'}</span>`; return; }
+  if (ds.fav){ const [l, k] = ds.fav.split('|'); const P = prog(); const key = `${l}:${k}`; if (P.f[key]) delete P.f[key]; else P.f[key] = 1; St.put('prog', P); b.setAttribute('aria-pressed', !!P.f[key]); b.textContent = P.f[key] ? '★ 즐겨찾기' : '☆ 즐겨찾기'; return; }
+  if (ds.memo){ const [l, k] = ds.memo.split('|'); const box = document.getElementById(l === 'q' ? `mm-q-${k}` : `mm-${l}-${k}`); box.hidden = !box.hidden; b.setAttribute('aria-expanded', !box.hidden); if (!box.hidden) box.querySelector('textarea').focus(); return; }
+  if (ds.sub){ const [l, k] = ds.sub.split('|'); const box = document.getElementById(`sb-${l}-${k}`); if (!box.hidden){ box.hidden = true; return; } box.hidden = false; box.textContent = '하위법령을 불러오는 중…'; const S = await sub(l); const a = LAW[l].arts[k];
+    box.innerHTML = a.s.map(id => S[id]).filter(Boolean).map(x => `<details><summary><span class="chip">${x.src === '령' ? '시행령' : '시행규칙'}</span> ${esc(x.no)}(${esc(x.t)})</summary>${x.p.map(p => `<p>${esc(p)}</p>`).join('')}</details>`).join('') + `<p class="hint">본문에 ‘법 ${esc(a.no)}’를 인용한 하위법령 조문입니다. (${esc((META[l] || {})['령'] || '')} / ${esc((META[l] || {})['규'] || '')})</p>`; return; }
+  if (ds.ans){ const box = b.closest('.ox'); const {ok, o} = oxAnswer(box.dataset.oxid, ds.ans); box.classList.add(ok ? 'ok' : 'ng'); box.querySelectorAll('button').forEach(x => x.disabled = true); const e = box.querySelector('.oxe'); e.hidden = false; e.textContent = `${ok ? '정답' : '오답'} · 답은 ${o.a}. ${o.e}`; return; }
+  if (ds.dans){ const d = st.drill; const x = d.deck[d.i]; const {ok} = oxAnswer(x.id, ds.dans); d.shown = true; d.last = ok; if (ok) d.ok++; return render(); }
+  if (b.id === 'dnext'){ const d = st.drill; d.i++; d.shown = false; return render(); }
+  if (ds.jump){ const [l, k] = ds.jump.split('|'); return jump(l, k); }
+  if (ds.start){ const id = ds.start; if (id[0] === 'g') await gset(+id.slice(1)); const rg = document.querySelector(`input[name=rg-${id}]:checked`).value; const md = document.querySelector(`input[name=md-${id}]:checked`).value; return startExam(id, rg, md); }
+  if (ds.opt !== undefined && st.exam){ const e = st.exam; const d = exDeck(e)[e.idx], qk = `${d.k}-${d.i}`; if (e.mode === 'study' && e.ans[qk] === undefined) act(0, okA(exQ(e, d), +ds.opt)); e.ans[qk] = +ds.opt; return render(); }
+  if (ds.go !== undefined && st.exam){ st.exam.idx = +ds.go; return render(); }
+  if (b.id === 'qprev'){ st.exam.idx--; return render(); }
+  if (b.id === 'qnext'){ st.exam.idx++; return render(); }
+  if (b.id === 'qsubmit' || b.id === 'qsubmit2'){ const e = st.exam; const deck = exDeck(e); const left = deck.filter(x => e.ans[`${x.k}-${x.i}`] === undefined).length; if (e.deck || !left || b.dataset.sure){ return submitExam(); } b.dataset.sure = '1'; b.textContent = `안 푼 ${left}문항이 있어요 · 그래도 제출`; return; }
+  if (b.id === 'exquit'){ if (!b.dataset.sure){ b.dataset.sure = '1'; b.textContent = '정말 나가기'; return; } const g = st.exam && st.exam.id[0] === 'g'; st.exam = null; st.rv = null; if (g){ location.hash = '#past'; return; } return render(); }
+  if (b.id === 'retry'){ const res = st.rv; const s = setOf(res.id); const deck = res.keys.flatMap(k => s.subjects.find(x => x.key === k).qs.map((q, i) => ({k, i, q}))).filter(x => !okA(x.q, res.ans[`${x.k}-${x.i}`])).map(({k, i}) => ({k, i})); st.exam = {id:res.id, keys:res.keys, cur:0, idx:0, ans:{}, mode:'study', left:0, deck}; return render(); }
+  if (b.id === 'exback'){ const g = st.rv && st.rv.id[0] === 'g'; st.rv = null; st.exam = null; if (g){ location.hash = '#past'; return; } return render(); }
+  if (ds.rvf){ st.rvf = ds.rvf; return render(); }
+  if (ds.pf !== undefined){ st.pastF = ds.pf; return render(); }
+  if (ds.pv !== undefined){ st.pv = ds.pv ? {r:+ds.pv.split('|')[0], k:ds.pv.split('|')[1], f:''} : null; await render(); window.scrollTo(0, 0); return; }
+  if (ds.pvf !== undefined && st.pv){ st.pv.f = ds.pvf; return render(); }
+  if (ds.pvh){ st.pvHide = !st.pvHide; return render(); }
+  if (ds.open){ const art = b.closest('article'); art.classList.toggle('open'); b.textContent = art.classList.contains('open') ? '다시 가리기' : '정답·해설 보기'; return; }
+  if (ds.gq){ const [l, k] = ds.gq.split('|'); const box = document.getElementById(`gqb-${l}-${k}`); box.hidden = !box.hidden; return; }
+  if (ds.gopen){ const [r, s2, n] = ds.gopen.split('-'); st.pv = {r:+r, k: s2 === '1' ? 'ip' : 'civil', f:'', focus:+n}; st.pvKeep = true; if (location.hash !== '#past'){ location.hash = '#past'; } else { await render(); } return; }
+  if (ds.gdel){ if (!b.dataset.sure){ b.dataset.sure = '1'; b.textContent = '삭제 확인'; return; } St.del(ds.gdel); return render(); }
+  if (ds.day){ $('daysay').textContent = ds.day; return; }
+  if (b.id === 'recout'){ const t = $('rectx'); try { t.value = await packRec(); } catch(e){ return toast('이 브라우저에서는 기록 코드를 만들 수 없습니다.'); } t.hidden = false; try { await navigator.clipboard.writeText(t.value); toast('기록 코드를 복사했습니다.'); } catch(e){ t.focus(); t.select(); toast('아래 글을 모두 선택해 복사해 주세요.'); } return; }
+  if (b.id === 'mdcopy'){ const memo = Object.entries(St.docs).filter(([k]) => k.startsWith('n-')).map(([, v]) => `## ${v.label}\n\n${v.t}\n`).join('\n'); try { await navigator.clipboard.writeText(memo || '(메모 없음)'); b.textContent = '복사했어요'; } catch(e){ b.textContent = '복사를 허용하지 않는 환경이에요'; } return; }
+});
+document.addEventListener('keydown', ev => {
+  if (/INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+  if (st.view === 'drill' && st.drill && st.drill.deck.length){ const k = ev.key.toUpperCase(); if (!st.drill.shown && (k === 'O' || k === 'X')){ document.querySelector(`[data-dans=${k}]`)?.click(); } else if (st.drill.shown && ev.key === 'Enter'){ document.getElementById('dnext')?.click(); ev.preventDefault(); } }
+  if (st.view === 'exam' && st.exam){ if (/^[1-5]$/.test(ev.key)) document.querySelector(`[data-opt="${+ev.key - 1}"]`)?.click(); if (ev.key === 'ArrowRight') document.getElementById('qnext')?.click(); if (ev.key === 'ArrowLeft') document.getElementById('qprev')?.click(); }
+});
+addEventListener('claude:export', e => {
+  const rows = Object.entries(St.docs).filter(([k]) => k.startsWith('n-')).map(([, v]) => ({'구분':'메모', '대상':v.label, '내용':v.t}));
+  e.detail.setRows('#app', rows);
+});
+
+/* ---------- boot ---------- */
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({st: {...st, drill: null}}));
+async function boot(data){
+  if (data && data.st){ st = Object.assign(st, data.st); }
+  try {
+    [POINTS, EXAMS, META] = await Promise.all([getJSON('data/points.json', '출제 포인트'), getJSON('data/exams.json', '모의고사'), getJSON('data/meta.json')]);
+    gidx().catch(() => null);
+    for (const id of [st.exam && st.exam.id, st.rv && st.rv.id, st.lastRes && st.lastRes.id]) if (id && id[0] === 'g') { try { await gset(+id.slice(1)); } catch(e){ st.exam = null; st.rv = null; st.lastRes = null; } }
+    POINTS.forEach(p => { (PBY[p.law] = PBY[p.law] || {}); (PBY[p.law][p.k] = PBY[p.law][p.k] || []).push(p); });
+  } catch(e){ app.innerHTML = '<p class="lead">학습 자료를 불러오지 못했어요. 새로고침해 주세요.</p>'; return; }
+  St.docs = St.lsGet(); await runLoad();
+  route();
+  connect();
+}
+if (hot && hot.ready) hot.ready(boot); else boot(hot && hot.data ? hot.data : {});
+}
+</script>
+
+<style>
+.lawtabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.lawtabs button{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);font-family:var(--serif);font-weight:700}
+.lawtabs button[aria-selected=true]{background:var(--band);border-color:var(--band);color:#fff}
+.studywrap{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:start}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--paper)}
+.toc ol{list-style:none;margin:10px 0 0;padding:0}
+.toc li button{width:100%;text-align:left;border:0;background:none;padding:7px 8px;border-radius:5px;font-size:14px;min-height:36px;display:flex;justify-content:space-between;gap:8px}
+.toc li button small{color:var(--mut)}
+.toc li button[aria-current=true]{background:var(--band);color:#fff}
+.toc li button[aria-current=true] small{color:#e9d9c9}
+.toc .lv0 button{font-weight:700;font-family:var(--serif);margin-top:8px}
+.toc .lv2 button{padding-left:20px}.toc .lv3 button{padding-left:32px}
+.srch{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.srch input{min-height:44px;font-size:16px;padding:8px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.filters button{min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.studyhead{border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+.studyhead h2{font-size:clamp(22px,3vw,30px)}
+.ver{margin:0 0 4px;color:var(--mut);font-size:13px}
+.arts{display:grid;gap:18px}
+.art{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:18px 20px}
+.art.key{border-left:5px solid var(--gold)}
+.art.del{opacity:.55}
+.art.flash,.rv.flash{box-shadow:0 0 0 3px var(--gold)}
+.art header{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+.art h3{font-size:20px}
+.art h3 span{font-weight:500;margin-left:6px}
+.stars{color:var(--gold);letter-spacing:2px}
+.chip.warn{border-color:var(--acc);color:var(--acc)}
+.txt{font-family:var(--serif);font-size:16.5px;line-height:1.85;margin-top:8px}
+.txt p{margin:.25em 0}
+.txt p.hist{font-family:inherit;font-size:13px;color:var(--mut)}
+.pt{margin-top:14px;background:var(--paper);border-radius:8px;padding:14px 16px}
+.pt p{margin:.5em 0}
+.pth{font-family:var(--serif);font-weight:700;font-size:17px}
+.pth span{display:inline-block;background:var(--band);color:#fff;font:700 12px/1.6 "IBM Plex Sans KR",sans-serif;padding:0 8px;border-radius:3px;margin-right:8px;vertical-align:2px}
+.trap{border-left:4px solid var(--acc);padding:8px 12px;background:var(--card);border-radius:0 6px 6px 0}
+.trap b{color:var(--acc);margin-right:6px}
+.oxs{display:grid;gap:10px;margin-top:10px}
+.ox{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;background:var(--card)}
+.ox p{margin:0}
+.oxb{display:flex;gap:8px;margin-top:8px}
+.oxb button{min-width:56px;min-height:40px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);font:900 18px var(--serif)}
+.ox.ok{border-color:var(--ok)}.ox.ng{border-color:var(--ng)}
+.ox.ok .oxe{color:var(--ok)}.ox.ng .oxe{color:var(--ng)}
+.oxe{margin-top:8px!important}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts button{min-height:40px;padding:6px 12px;border-radius:6px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.acts button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.rd{display:inline-flex;align-items:center;gap:4px}
+.rd i{width:11px;height:11px;border-radius:50%;border:1.5px solid light-dark(#4b0f1d,#d8b66c);display:inline-block}
+.rd i.on{background:light-dark(#4b0f1d,#d8b66c)}
+.rd span{margin-left:4px}
+.subbox{margin-top:12px;border-top:1px solid var(--line);padding-top:10px;font-size:15px}
+.subbox details{border-bottom:1px solid var(--line);padding:8px 0}
+.subbox summary{cursor:pointer;font-weight:500}
+.subbox p{font-family:var(--serif);margin:.3em 0}
+.hint{color:var(--mut);font-size:13px}
+.memo{margin-top:12px}
+.memo textarea{width:100%;font-size:16px;padding:10px 12px;border:1.5px solid var(--gold);border-radius:6px;background:var(--card);color:var(--ink);resize:vertical}
+.memo small{color:var(--mut)}
+.pager{display:flex;justify-content:space-between;align-items:center;margin-top:24px}
+@media(max-width:900px){.studywrap{grid-template-columns:1fr}.toc{position:static;max-height:300px}}
+.drill{max-width:760px;margin:0 auto}
+.dmeta{display:flex;flex-wrap:wrap;gap:12px;color:var(--mut);font-size:14px}
+.dq{font:700 clamp(20px,2.6vw,26px)/1.55 var(--serif);margin:18px 0 22px}
+.dbtn{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.btn.big{min-height:84px;font:900 40px var(--serif)}
+.dres{margin-top:20px;border-radius:10px;padding:16px 18px;background:var(--paper);border-left:6px solid var(--ok)}
+.dres.ng{border-left-color:var(--ng)}
+.dres.ok b{color:var(--ok)}.dres.ng b{color:var(--ng)}
+.dkeys{color:var(--mut);font-size:13px;margin-top:22px}
+.drillform{display:grid;gap:14px;max-width:760px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 16px}
+legend{font-weight:700;font-family:var(--serif);margin-bottom:6px;width:100%}
+fieldset label{display:flex;align-items:center;gap:6px;min-height:36px}
+.exset h3{font-size:22px}
+.seg{margin-top:10px}
+.exbar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--band);color:#fff;border-radius:10px;padding:10px 16px;margin-bottom:18px}
+.exbar .btn{margin-left:auto;background:transparent;color:#fff;border-color:#ffffff66}
+.clock{font:900 22px var(--serif);color:var(--gold)}
+.clock.low{color:#ff9a8a}
+.exgrid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}
+.qcard{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--card)}
+.qno{font:900 20px var(--serif);margin:0}
+.qno small{font:500 13px "IBM Plex Sans KR",sans-serif;color:var(--mut);margin-left:6px}
+.qs{font-size:17.5px;line-height:1.7;margin:10px 0 14px;font-weight:500}
+.qimg{margin:0 0 14px;border:1px solid var(--line);background:#fff;padding:6px}
+.qimg img{display:block;width:100%;height:auto}
+.qimg figcaption{font-size:12px;color:var(--mut,#777);padding:6px 4px 0}
+.opts.imgo{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.opts.imgo li{margin:0}
+.opts.imgo .opt{justify-content:center;text-align:center}
+.opts.imgo .opt span+span{display:none}
+.qbox{border:1px solid var(--ink);padding:10px 14px;margin-bottom:14px;font-family:var(--serif)}
+.qbox p{margin:.3em 0}
+.opts{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.opt{width:100%;display:grid;grid-template-columns:30px minmax(0,1fr);gap:6px;text-align:left;border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--card);min-height:48px;line-height:1.6}
+.opt span:first-child{font:700 18px var(--serif)}
+.opt.sel{border-color:var(--band);box-shadow:inset 0 0 0 1px var(--band)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,var(--card))}
+.opt.wrong{border-color:var(--ng);background:color-mix(in srgb,var(--ng) 8%,var(--card))}
+.oe{margin:4px 0 6px 36px;font-size:14.5px;color:var(--mut)}
+.tag{font-style:normal;font-size:12px;font-weight:700;padding:0 6px;border-radius:3px;background:var(--ink);color:var(--bg)}
+.qnav{display:flex;justify-content:space-between;margin-top:18px}
+.omr{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--paper);position:sticky;top:64px}
+.omr>p{margin:0 0 8px;font:700 14px var(--serif)}
+.omr>div{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.omr button{min-height:40px;border:1px solid var(--line);border-radius:5px;background:var(--card);font-size:12px;display:grid;line-height:1.1;padding:2px}
+.omr button i{font-style:normal;font-size:13px;color:var(--band)}
+.omr button.on{border-color:var(--band)}
+.omr button.cur{outline:2px solid var(--gold)}
+@media(max-width:900px){.exgrid{grid-template-columns:1fr}.omr{position:static}}
+.verdict{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.stamp{width:150px;height:150px;border-radius:50%;border:5px double var(--acc);color:var(--acc);display:grid;place-content:center;text-align:center;font:900 40px/1 var(--serif);transform:rotate(-8deg)}
+.stamp small{font:700 13px "IBM Plex Sans KR",sans-serif;margin-top:8px}
+.stamp.pass{border-color:var(--ok);color:var(--ok)}
+.stamp.part{border-color:var(--mut);color:var(--mut)}
+.avg{font:900 56px/1 var(--serif);margin:0}
+.avg small{font-size:18px;margin-left:6px;color:var(--mut)}
+.sbars{display:grid;gap:12px;margin:24px 0}
+.sb{display:grid;grid-template-columns:150px minmax(0,1fr) 130px;gap:12px;align-items:center}
+.sb .track{height:14px;background:var(--paper);border-radius:99px;position:relative;overflow:hidden}
+.sb .track::after{content:"";position:absolute;left:40%;top:0;bottom:0;border-left:2px dashed var(--ink)}
+.sb .track i{display:block;height:100%;background:var(--band)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.rvlist{display:grid;gap:16px;margin-top:16px}
+.rv{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--card)}
+.rv.bad{border-left:5px solid var(--ng)}
+.rv .opt{cursor:default}
+.gform{display:grid;gap:12px}
+.gform h3{font-size:20px}
+.gf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.gform label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.gform input,.gform select,.gform textarea{min-height:44px;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.glist{display:grid;gap:10px;margin-top:14px}
+.gi{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--card)}
+.gi p{margin:.4em 0 0;white-space:pre-wrap}
+.gi .chip{margin-left:8px}
+/* 기출 정리 */
+.gsets{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.gset h3 small{font:500 14px "IBM Plex Sans KR",sans-serif;color:var(--mut);margin-left:4px}
+.gset .seg{margin-top:6px}
+.gset .btn.pri{margin-top:10px}
+.gset .two{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.gset .two .btn{padding:8px 6px;font-size:14px}
+.mut{color:var(--mut)}
+.src{font-size:12.5px;color:var(--mut);margin:.8em 0 0;line-height:1.5}
+.g2a{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.tblwrap{overflow-x:auto}
+table.dist{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-bottom:16px}
+table.dist caption{text-align:left;font:700 15px var(--serif);padding-bottom:6px}
+table.dist th,table.dist td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:center;font-size:14px}
+table.dist th[scope=row]{text-align:left;font-weight:500}
+table.dist thead th{color:var(--mut);font-weight:500}
+.toprefs{display:flex;flex-wrap:wrap;gap:6px}
+.toprefs button{min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);font-size:14px}
+.toprefs button span{color:var(--mut);font-size:12px}
+.toprefs button b{color:var(--acc);margin-left:2px}
+.pvhead{display:flex;flex-wrap:wrap;align-items:center;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.pvhead h2{font-size:clamp(20px,3vw,28px)}
+.jd{display:inline-block;min-width:22px;text-align:center;font:700 12px "IBM Plex Sans KR",sans-serif;padding:1px 5px;border-radius:3px;margin-right:4px;color:#fff;vertical-align:1px}
+.jd.o{background:var(--ok)}.jd.x{background:var(--ng)}.jd.m{background:var(--mut)}
+.bxe{margin:10px 0 4px;border-top:1px dashed var(--line);padding-top:8px}
+.bxe p{margin:.35em 0;font-size:14.5px;color:var(--mut)}
+.rvlist.hide article:not(.open) .oe,.rvlist.hide article:not(.open) .bxe,.rvlist.hide article:not(.open) .trap,.rvlist.hide article:not(.open) .tag{display:none}
+.rvlist.hide article:not(.open) .opt.right{border-color:var(--line);background:var(--card)}
+.gqb{color:var(--acc)!important;border-color:var(--acc)!important}
+.gqbox{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.gqbox button{min-height:38px;padding:4px 10px;border:1px solid var(--acc);border-radius:6px;background:var(--card);font-size:14px;text-align:left}
+.gqbox small{color:var(--mut)}
+.gcta{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-left:5px solid var(--gold)}
+.gcta .btn{text-decoration:none;display:inline-flex;align-items:center}
+@media(max-width:600px){.sb{grid-template-columns:1fr}.top .wrap{gap:14px}}
+.bars{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:2px;height:168px}.bars button{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;border:0;background:none;padding:20px 0 24px;height:168px}.bars i{width:min(24px,82%);background:light-dark(#8a2438,#d8b66c);border-radius:4px 4px 0 0;flex:none}.bars button:hover i{background:light-dark(#4b0f1d,#f0d79b)}.bars em{line-height:18px;font-style:normal;font-size:13px;font-weight:700}.bars span{position:absolute;bottom:0;left:0;right:0;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:3px;text-align:center}
+.inp{width:100%;min-height:44px;font-size:16px;padding:9px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);margin:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:6px;z-index:50;max-width:90vw}
+footer{border-top:1px solid var(--line);background:var(--paper);color:var(--mut);font-size:13.5px;line-height:1.65;padding-block:18px 28px}footer p{margin:0 0 6px;max-width:90ch}footer a{color:inherit}
+</style>
+<footer><div class="wrap">
+  <p><b>자료 출처</b> 기출문제 원문은 한국산업인력공단이 시행한 변리사 제1차 시험 문제지(제59~63회)입니다. 회차별 원문과 이용 조건은 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener">Q-Net</a>에서 확인할 수 있습니다. 정답을 정한 근거는 회차마다 적어 두었습니다. 출제 포인트, OX, 모의고사, 해설은 학습용으로 만든 것이며 공단의 공식 자료가 아닙니다.</p>
+  <p>법령 원문: 국가법령정보센터 공포 법령. 법마다 적힌 시행일을 확인하세요. 시험에 적용되는 법령과 시험 일정은 제64회 시행계획 공고를 따릅니다.</p>
+</div></footer>
+</body>
+</html>
