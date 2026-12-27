@@ -38,8 +38,10 @@ button{cursor:pointer}
 .chip{display:inline-flex;align-items:center;gap:4px;font-size:13px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>if(navigator.standalone)document.documentElement.classList.add("ios")</script>
 </head>
 <body>
+<div id="sb" aria-hidden="true"></div><script>(()=>{const r=document.documentElement;if(!r.classList.contains("ios"))return;let b=document.getElementById("sb"),c=getComputedStyle(b).backgroundColor;const f=()=>{const n=getComputedStyle(b).backgroundColor;if(n!==c){c=n;const x=b.cloneNode();b.replaceWith(x);b=x}};new MutationObserver(f).observe(r,{attributes:true});matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>setTimeout(f,60))})()</script>
 
 <style>
 .top{background:var(--band);color:#f6ecdf;position:relative;overflow:hidden;border-bottom:3px solid var(--gold)}
@@ -1036,6 +1038,13 @@ button.sync{border:0;background:none;font:inherit;font-size:13px;min-height:44px
 .lk{border:0;background:none;padding:8px 0;min-height:44px;color:var(--acc);font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.pv{padding:6px 0 14px;max-width:72ch}.pv h4{font-size:17px;margin:18px 0 4px}.pv p,.pv li{margin:4px 0}.pv ul{margin:0;padding-left:1.2em}#pv{scroll-margin-top:60px}.pv a{color:var(--acc)}
 .stp{margin:0 0 10px;padding-left:1.3em}.stp li{margin:.35em 0}.pgb{height:8px;border-radius:4px;background:var(--paper);overflow:hidden;margin:10px 0}.pgb i{display:block;height:100%;background:var(--gold)}
 html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
+/* iPhone·iPad 홈 화면 앱: 상태바 바로 밑에 화면 폭을 채우는 고정된 단색 띠(11px 이상)가 있으면 iOS가 흐림 효과를 없애고 상태바를 그 색으로 칠한다. 없거나 투명하면 맨 위 내용이 흐려진다. */
+#sb{display:none}
+.ios{--st:calc(12px + env(safe-area-inset-top,0px))}
+.ios #sb{display:block;position:fixed;inset:0 0 auto 0;height:var(--st);background-color:var(--band);z-index:80;pointer-events:none}
+.ios .top{padding-top:var(--st)}
+html.ios{scroll-padding-top:calc(72px + var(--st))}.ios nav.tabs{top:var(--st)}.ios .toc,.ios .omr{top:calc(64px + var(--st))}@media(min-width:901px){.ios .toc{max-height:calc(100vh - 80px - var(--st))}}
+@media print{.ios #sb{display:none}}
 </style>
 <footer><div class="wrap">
   <p><b>자료 출처</b> 기출문제 원문은 한국산업인력공단이 시행한 변리사 제1차 시험 문제지(제59~63회)입니다. 회차별 원문과 이용 조건은 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener">Q-Net</a>에서 확인할 수 있습니다. 정답을 정한 근거는 회차마다 적어 두었습니다. 출제 포인트, OX, 모의고사, 해설은 학습용으로 만든 것이며 공단의 공식 자료가 아닙니다.</p>

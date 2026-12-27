@@ -7,3 +7,10 @@ button.sync{border:0;background:none;font:inherit;font-size:13px;min-height:44px
 .lk{border:0;background:none;padding:8px 0;min-height:44px;color:var(--acc);font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.pv{padding:6px 0 14px;max-width:72ch}.pv h4{font-size:17px;margin:18px 0 4px}.pv p,.pv li{margin:4px 0}.pv ul{margin:0;padding-left:1.2em}#pv{scroll-margin-top:60px}.pv a{color:var(--acc)}
 .stp{margin:0 0 10px;padding-left:1.3em}.stp li{margin:.35em 0}.pgb{height:8px;border-radius:4px;background:var(--paper);overflow:hidden;margin:10px 0}.pgb i{display:block;height:100%;background:var(--gold)}
 html{-webkit-text-size-adjust:100%}body{overscroll-behavior-y:none}
+/* iPhone·iPad 홈 화면 앱: 상태바 바로 밑에 화면 폭을 채우는 고정된 단색 띠(11px 이상)가 있으면 iOS가 흐림 효과를 없애고 상태바를 그 색으로 칠한다. 없거나 투명하면 맨 위 내용이 흐려진다. */
+#sb{display:none}
+.ios{--st:calc(12px + env(safe-area-inset-top,0px))}
+.ios #sb{display:block;position:fixed;inset:0 0 auto 0;height:var(--st);background-color:var(--band);z-index:80;pointer-events:none}
+.ios .top{padding-top:var(--st)}
+html.ios{scroll-padding-top:calc(72px + var(--st))}.ios nav.tabs{top:var(--st)}.ios .toc,.ios .omr{top:calc(64px + var(--st))}@media(min-width:901px){.ios .toc{max-height:calc(100vh - 80px - var(--st))}}
+@media print{.ios #sb{display:none}}

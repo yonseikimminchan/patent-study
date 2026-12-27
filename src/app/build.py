@@ -27,6 +27,9 @@ face=''.join(f'@font-face{{font-family:"{n}";font-weight:{w};font-style:normal;f
 s,n=re.subn(r'<link href="https://fonts.googleapis[^>]*>\n','<link rel="manifest" href="app.webmanifest">\n<link rel="icon" href="icons/192.png" type="image/png">\n<link rel="apple-touch-icon" href="icons/180.png">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-title" content="변리사 학습실">\n<meta name="theme-color" content="#4b0f1d">\n',s); assert n==1
 i=s.index('<style>'); s=s[:i]+'<style>\n'+face+'</style>\n'+s[i:]
 i=s.index('</style>\n<footer>'); s=s[:i]+rd('app.css')+s[i:]
+# 상태바 띠(iPhone·iPad 홈 화면 앱에서만 보인다. app.css의 #sb)
+r('</head>','<script>if(navigator.standalone)document.documentElement.classList.add("ios")</script>\n</head>')
+r('<body>\n','<body>\n<div id="sb" aria-hidden="true"></div><script>(()=>{const r=document.documentElement;if(!r.classList.contains("ios"))return;let b=document.getElementById("sb"),c=getComputedStyle(b).backgroundColor;const f=()=>{const n=getComputedStyle(b).backgroundColor;if(n!==c){c=n;const x=b.cloneNode();b.replaceWith(x);b=x}};new MutationObserver(f).observe(r,{attributes:true});matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>setTimeout(f,60))})()</script>\n')
 assert 'fonts.googleapis' not in s and 'fonts.gstatic' not in s
 os.makedirs(O,exist_ok=True); open(f'{O}/index.html','w',encoding='utf8').write(s)
 if O!=R:
